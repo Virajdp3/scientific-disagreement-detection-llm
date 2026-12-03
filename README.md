@@ -1,4 +1,4 @@
-# Assignment 1 submission draft
+# Assignment 1
 
 - `data/`: three gold-label JSON files (provisional, abstract-based).
 - `prompts/`: zero-shot and structured-comparison prompt templates.
