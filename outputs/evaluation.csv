@@ -1,0 +1,7 @@
+pair_id,strategy,gold_conflict_type,predicted_conflict_type,type_correct_0_1,claim_correct_0_1,explanation_score_1_to_5,notes
+pair1_scaling,zero_shot,methodological_disagreement,contradictory_results,0,1,3,Identifies model-size/token allocation issue but overstates as direct contradiction.
+pair1_scaling,structured_comparison,methodological_disagreement,definition_scope_mismatch,0,1,4,Nuanced optimization perspective; strict category differs from gold label.
+pair2_attention,zero_shot,contradictory_results,definition_scope_mismatch,0,1,4,Captures debate but classifies as definition/scope mismatch.
+pair2_attention,structured_comparison,contradictory_results,definition_scope_mismatch,0,1,5,Good methodological comparison but strict category differs.
+pair3_cot,zero_shot,definition_scope_mismatch,definition_scope_mismatch,1,1,5,Correctly identifies scope/generalization difference.
+pair3_cot,structured_comparison,definition_scope_mismatch,definition_scope_mismatch,1,1,5,Correctly identifies task scope and prompt-specificity limits.

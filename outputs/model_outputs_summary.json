@@ -1,0 +1,32 @@
+{
+  "pair1_scaling": {
+    "zero_shot": {
+      "conflict_type": "contradictory_results",
+      "summary": "Contrasts larger-model sample efficiency with Chinchilla's proportional scaling of data and model size."
+    },
+    "structured_comparison": {
+      "conflict_type": "definition_scope_mismatch",
+      "summary": "Distinguishes cross-entropy/sample efficiency from downstream-task performance."
+    }
+  },
+  "pair2_attention": {
+    "zero_shot": {
+      "conflict_type": "definition_scope_mismatch",
+      "summary": "Contrasts attention faithfulness findings with the role of explanation definitions and testing scope."
+    },
+    "structured_comparison": {
+      "conflict_type": "definition_scope_mismatch",
+      "summary": "Compares assumptions, model components, and alternative testing protocols."
+    }
+  },
+  "pair3_cot": {
+    "zero_shot": {
+      "conflict_type": "definition_scope_mismatch",
+      "summary": "Contrasts broad reasoning-task gains with prompt-specific Blocksworld results."
+    },
+    "structured_comparison": {
+      "conflict_type": "definition_scope_mismatch",
+      "summary": "Contrasts multiple reasoning tasks with planning and generalization limits."
+    }
+  }
+}
