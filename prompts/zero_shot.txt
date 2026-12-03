@@ -1,0 +1,1 @@
+Identify the scientific disagreement using only the two supplied abstracts. Do not invent evidence. Return JSON with conflicting_claim, conflict_type (contradictory_results, methodological_disagreement, replication_failure, definition_scope_mismatch, effect_size_disagreement, outdated_information), and explanation (2-4 sentences).\nPAPER A: {paper_a}\nPAPER B: {paper_b}\n

@@ -1,0 +1,22 @@
+{
+  "pair_id": "pair2_attention",
+  "domain": "AI/ML and NLP",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain and Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://aclanthology.org/N19-1357/"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe and Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://aclanthology.org/D19-1002/"
+  },
+  "conflicting_claim": "Can attention weights be used as meaningful explanations of model predictions?",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Abstract: Jain and Wallace report attention weights often do not provide meaningful explanations, may be uncorrelated with gradient-based importance, and different attention distributions can yield equivalent predictions.",
+  "evidence_b": "Abstract: Wiegreffe and Pinter challenge assumptions and definitions in the earlier work, propose alternative tests, and argue prior work does not disprove attention's usefulness.",
+  "explanation": "Jain and Wallace argue standard attention weights should generally not be treated as meaningful explanations. Wiegreffe and Pinter argue the conclusion depends on definition and evaluation protocol, and present alternative tests supporting interpretability in some settings.",
+  "status": "Provisional; abstract-based; full-text evidence must be verified."
+}

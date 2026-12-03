@@ -1,0 +1,22 @@
+{
+  "pair_id": "pair3_cot",
+  "domain": "AI/ML and LLM reasoning",
+  "paper_a": {
+    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+    "authors": "Jason Wei et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2201.11903"
+  },
+  "paper_b": {
+    "title": "Chain of Thoughtlessness? An Analysis of CoT in Planning",
+    "authors": "Kaya Stechly, Karthik Valmeekam, and Subbarao Kambhampati",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2405.04776"
+  },
+  "conflicting_claim": "Do chain-of-thought benefits generalize broadly, or depend strongly on task and demonstration specificity?",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Abstract: Wei et al. report improvements on arithmetic, commonsense, and symbolic reasoning tasks using chain-of-thought demonstrations.",
+  "evidence_b": "Abstract: Stechly et al. study Blocksworld planning and report gains depend on highly specific prompts and deteriorate as query complexity exceeds examples.",
+  "explanation": "Wei et al. report improvements across several reasoning task categories. Stechly et al. focus on planning and find gains depend on example specificity and may deteriorate when query complexity exceeds examples. The findings differ in task scope and generalization conditions.",
+  "status": "Provisional; abstract-based; full-text evidence must be verified."
+}

@@ -1,0 +1,22 @@
+{
+  "pair_id": "pair1_scaling",
+  "domain": "AI/ML",
+  "paper_a": {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan et al.",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2001.08361"
+  },
+  "paper_b": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2203.15556"
+  },
+  "conflicting_claim": "How should fixed training compute be allocated between model size and training tokens?",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Abstract: Kaplan et al. argue larger models are more sample-efficient and compute-efficient training uses very large models with relatively modest data, stopping before convergence.",
+  "evidence_b": "Abstract: Hoffmann et al. argue current models are undertrained and model size and training-token count should scale together.",
+  "explanation": "The papers derive different recommendations for allocating a fixed compute budget. Kaplan et al. favor very large models trained on comparatively modest data, whereas Hoffmann et al. argue model size and token count should scale together.",
+  "status": "Provisional; abstract-based; full-text evidence must be verified."
+}
