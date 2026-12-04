@@ -4,7 +4,7 @@
 - `prompts/`: zero-shot and structured-comparison prompt templates.
 - `outputs/evaluation.csv`: six-row evaluation table.
 - `outputs/model_outputs_summary.json`: summaries transcribed from terminal screenshots; not raw model output.
-- `Assignment1_Report_DRAFT.docx`: report draft.
+- `Assignment1_Report.docx`: report draft.
 
 ## Reproducibility
 The experiments were run locally using Ollama and Qwen3 4B. Install Ollama from https://ollama.com/download, run `ollama pull qwen3:4b`, install Python package `ollama`, and execute the existing experiment script from the project.
